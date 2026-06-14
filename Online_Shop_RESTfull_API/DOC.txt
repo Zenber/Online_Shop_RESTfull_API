@@ -1,0 +1,18 @@
+Application is a RESTful API for an online shop. It is built using .NET 10 and C# 14. The API provides endpoints for user registration, authentication, and product management.
+For database used PostgreSQL. The API is designed to be scalable and secure, with support for JWT-based authentication and role-based access control.
+For authentication, the API uses JWT tokens. Users can register and log in to receive a token, which must be included in the Authorization header of subsequent requests to access protected endpoints.
+
+
+In app there are 2 rolles: Admin and Customer.
+
+
+/api/aut/register
+expects a JSON object in the request body with the following structure
+{
+  "email": "test@gmail.com",
+  "password": "MySecretPassword123",
+  "fullName": "Jhon Smith"
+}
+
+For testing use localhost:port/scalar/v1 
+port is in the terminal after app start.
